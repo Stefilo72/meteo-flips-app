@@ -1,0 +1,926 @@
+[
+ {
+  "version_code": 2,
+  "version_name": "1.1",
+  "data": "20/11/2026",
+  "note": "Aggiornamento automatico: all'apertura l'app controlla se c'è una versione nuova, mostra le novità e la installa con un tocco.\nNella scheda Fonti si vede la versione installata."
+ },
+ {
+  "version_code": 3,
+  "version_name": "1.2",
+  "data": "20/11/2026",
+  "note": "Prova del sistema di aggiornamento automatico (nessun cambiamento visibile)."
+ },
+ {
+  "version_code": 4,
+  "version_name": "1.3",
+  "data": "20/11/2026",
+  "note": "Nuova scheda Pagella: per Rimini e Montescudo mostra quale fonte sbaglia meno a dire piove / non piove (ultimi 30 giorni, a 1, 2 e 3 giorni di anticipo), confrontando le previsioni con la pioggia misurata dalle stazioni ARPAE. Si aggiorna ogni notte.\nIl controllo degli aggiornamenti ora riprova da solo se la prima volta la rete non risponde."
+ },
+ {
+  "version_code": 5,
+  "version_name": "1.4",
+  "data": "20/11/2026",
+  "note": "L'app ora si chiama Meteo Flips."
+ },
+ {
+  "version_code": 6,
+  "version_name": "1.5",
+  "data": "20/11/2026",
+  "note": "Parte blu in alto più compatta: località, temperatura e icona sulla stessa riga.\n7 giorni: la goccia compare solo se la probabilità di pioggia è dal 20% in su, altrimenti c'è scritto Asciutto; il vento compare solo da 7 km/h in su."
+ },
+ {
+  "version_code": 7,
+  "version_name": "1.6",
+  "data": "20/11/2026",
+  "note": "La Pagella segue la località che hai scelto: per qualsiasi posto con un pluviometro ARPAE vicino (Emilia-Romagna e zone di confine) vedi chi ci prende di più con la pioggia lì.\n24 ore e 7 giorni usano la fonte più precisa per quella località (secondo la pagella) e la scrivono; puoi anche sceglierne un'altra.\nConfronto: fonti in ordine dalla più precisa alla meno precisa.\n24 ore: per oggi la lista parte dall'ora attuale (niente ore passate) e il grafico è in fondo."
+ },
+ {
+  "version_code": 8,
+  "version_name": "1.7",
+  "data": "20/11/2026",
+  "note": "24 ore più compatto: giorno su una riga, tolti i puntini, fonte e riepilogo più bassi."
+ },
+ {
+  "version_code": 9,
+  "version_name": "1.8",
+  "data": "20/11/2026",
+  "note": "Pulsante aggiorna (↻): il pulsante gira e in alto compare \"Aggiorno tutti i dati all'ora attuale…\", poi \"Dati aggiornati alle …\" (in verde) o un avviso rosso se non c'è rete. Torna sulla giornata di oggi dall'ora attuale."
+ },
+ {
+  "version_code": 10,
+  "version_name": "1.9",
+  "data": "20/11/2026",
+  "note": "Testi più leggibili: un po' più grandi e con più contrasto (testo principale nero, secondario grigio scuro, anche nei grafici).\n7 giorni: il nome della fonte sta sulla stessa riga del tempo, così le righe sono più basse."
+ },
+ {
+  "version_code": 11,
+  "version_name": "1.10",
+  "data": "21/11/2026",
+  "note": "Barra in basso: la scheda in cui sei ha la cornice blu e lo sfondo azzurro; la barra è più bassa e più vicina al fondo dello schermo."
+ },
+ {
+  "version_code": 12,
+  "version_name": "1.11",
+  "data": "21/11/2026",
+  "note": "I pulsanti di Android in basso (◁ ○ □) sono nascosti: ricompaiono trascinando dal basso verso l'alto, così non coprono più le icone dell'app.\nLa parte in alto è abbassata sotto l'ora e la batteria; scorrendo, il contenuto passa dietro una fascia blu.\nPiù contrasto: grigi molto scuri, frecce dei giorni grandi e piene, frecce del vento piene.\nGrafico \"Pioggia per fonte\" a sfumatura: più scura la linea, più attendibile la fonte (classifica della pagella). C'è anche in fondo a 24 ore."
+ },
+ {
+  "version_code": 13,
+  "version_name": "1.12",
+  "data": "22/11/2026",
+  "note": "Tira giù la pagina per aggiornare: tutto si sfoca, compare la rotellina e poi si ricarica.\nL'app si aggiorna da sola quando la riapri, se i dati hanno più di 20 minuti o è cambiato giorno.\n24 ore: meno margine ai lati, direzione del vento sulla stessa riga; la pioggia in millimetri è in arancio, le tracce restano blu.\nI due grafici (temperatura e pioggia per fonte) vanno sempre dalle 0 alle 24, sono allineati e per oggi hanno la riga tratteggiata dell'ora attuale."
+ },
+ {
+  "version_code": 14,
+  "version_name": "1.13",
+  "data": "22/11/2026",
+  "note": "24 ore: anche la barra della pioggia diventa arancione quando ci sono millimetri; con le tracce resta blu."
+ },
+ {
+  "version_code": 15,
+  "version_name": "1.14",
+  "data": "22/11/2026",
+  "note": "Tema scuro: sfondo antracite con scritte bianche.\nProvetta della pioggia accanto ai millimetri (24 ore e 7 giorni): si riempie con la quantità e cambia colore dal giallino (poca pioggia) all'azzurro, al blu, fino al viola (50 mm). Stessa scala per le barre della pioggia e per il grafico.\nPioggia per fonte: sullo sfondo scuro la linea più accesa è la fonte più attendibile."
+ },
+ {
+  "version_code": 16,
+  "version_name": "1.15",
+  "data": "22/11/2026",
+  "note": "Dopo l'aggiornamento dei dati, il messaggio verde sparisce del tutto: non resta più la barra scura in alto."
+ },
+ {
+  "version_code": 17,
+  "version_name": "1.16",
+  "data": "22/11/2026",
+  "note": "24 ore: la scritta del giorno (es. \"Oggi Domenica 22 nov\") è più grande."
+ },
+ {
+  "version_code": 18,
+  "version_name": "1.17",
+  "data": "22/11/2026",
+  "note": "24 ore: all'apertura la parte blu scorre via e in cima c'è la prima ora; il titolo del giorno resta fisso in alto mentre scorri.\nRadar in fondo a 24 ore (prima dei grafici): radar della Protezione Civile (pioggia al suolo, ultima ora animata, ogni 5 minuti, con pausa e cursore) e radar di Windy."
+ },
+ {
+  "version_code": 19,
+  "version_name": "1.18",
+  "data": "22/11/2026",
+  "note": "Radar Protezione Civile ridisegnato: stessi colori della provetta della pioggia (dal giallino al viola), senza velo grigio\nAnimazione delle ultime 3 ore, un fotogramma ogni 10 minuti, con play/pausa e cursore\nLegenda in mm/h sotto il radar\nTasto per vedere il radar a tutto schermo (anche Windy); il tasto indietro lo chiude\nWindy: solo radar, senza le previsioni dei giorni; tocca il logo Windy per aprire la sua app"
+ },
+ {
+  "version_code": 20,
+  "version_name": "1.19",
+  "data": "23/11/2026",
+  "note": "Nuovo: nei 7 giorni compare lo stato del terreno (secco, umido, bagnato, molle, zuppo), calcolato dalla pioggia delle ultime 3 settimane e da quella prevista\nAffidabilità rivista: ora conta solo la pioggia (quante fonti sono d'accordo su piove / non piove)\nSe tutte le fonti danno pioggia, o nessuna, l'affidabilità è alta"
+ },
+ {
+  "version_code": 21,
+  "version_name": "1.20",
+  "data": "23/11/2026",
+  "note": "Terreno nei 7 giorni: ora due valori, versante al sole (sud-ovest) e versante in ombra (nord-est)\nIl calcolo è ora per ora: pioggia, sole che arriva sul pendio, vento e da dove arriva, aria calda e secca (garbino), rugiada e brina di notte\nTarato su terreno argilloso come a Montescudo"
+ },
+ {
+  "version_code": 22,
+  "version_name": "1.21",
+  "data": "23/11/2026",
+  "note": "Terreno: quando asciuga scende di un gradino al giorno (zuppo, molle, bagnato, umido, secco)\nAffidabilità più severa: chi prevede pochissima pioggia conta come mezzo accordo"
+ },
+ {
+  "version_code": 23,
+  "version_name": "1.22",
+  "data": "23/11/2026",
+  "note": "Terreno per fascia oraria: nei 7 giorni mattina (9) → pomeriggio (15), nelle 24 ore una striscia ora per ora al sole e all'ombra\nNuovi stati: gelato, viscido (rugiada, brina sciolta, pioggerella), neve, polveroso\nIl calcolo tiene conto di gelo e disgelo, rugiada e brina, neve\nNuova mappa \"Dove girare\" nei 7 giorni: le località cercate con il pallino del terreno (metà sole, metà ombra); tocca il pallino per aprirla"
+ },
+ {
+  "version_code": 24,
+  "version_name": "1.23",
+  "data": "23/11/2026",
+  "note": "Terreno: il sole diretto conta solo quando è almeno 6° sopra l'orizzonte (colline e alberi lo nascondono prima del tramonto)"
+ },
+ {
+  "version_code": 25,
+  "version_name": "1.24",
+  "data": "23/11/2026",
+  "note": "Nuovo: attività per località, da scegliere nella parte azzurra (zona di mare, di montagna o di collina riconosciuta da sola)\nMare: onde (altezza, periodo, direzione) e vento in mare con le raffiche\nVento per il parapendio: ore volabili, vento e raffiche\nNeve: neve fresca, altezza del manto, zero termico\nTerreno: come prima, compare solo se è scelto"
+ },
+ {
+  "version_code": 26,
+  "version_name": "1.25",
+  "data": "23/11/2026",
+  "note": "Zone di mare: il vento è per windsurf, kite e vela, in nodi; \"vento buono\" da 13 nodi in su\nZone di mare: onde e vento accesi in automatico\nNuova mappa Windy del vento e delle onde nelle 24 ore (anche a tutto schermo)\nIn collina e montagna il vento resta quello per il parapendio"
+ },
+ {
+  "version_code": 27,
+  "version_name": "1.26",
+  "data": "23/11/2026",
+  "note": "Terreno: asciuga solo nelle ore di luce, di notte non può più passare per esempio da umido a secco\nNuovo gradino \"asciutto\" dopo umido; \"secco\" solo quando anche sotto è asciutto da giorni (al limite del polveroso)"
+ },
+ {
+  "version_code": 28,
+  "version_name": "1.27",
+  "data": "23/11/2026",
+  "note": "Vento sempre in nodi, in tutta l'app (anche per il parapendio e nel radar Windy)\nRadar spostati in fondo alla pagina 24 ore"
+ },
+ {
+  "version_code": 29,
+  "version_name": "1.28",
+  "data": "23/11/2026",
+  "note": "Terreno, corretto un errore: il versante in ombra asciugava alla stessa velocità di quello al sole\nOra ogni versante segue quanto è bagnato davvero; il sottosuolo argilloso resta pieno e l'acqua risale all'ombra\nIl versante in ombra è più riparato (meno vento e meno cielo): d'inverno resta indietro di giorni\nAl sole, dopo la pioggia, può tornare girabile già il giorno dopo (un gradino ogni 4 ore di luce)\nD'estate al sole il terreno diventa secco e polveroso quando il sole cuoce la superficie; all'ombra resta asciutto (il migliore)\nNuovo: \"Percorsi in zona\" nei 7 giorni (con Terreno acceso): percorsi MTB, sentieri CAI e bike park da OpenStreetMap entro 6 km, con versante e stato del terreno per ognuno; sulla mappa colorati con lo stato"
+ },
+ {
+  "version_code": 30,
+  "version_name": "1.29",
+  "data": "23/11/2026",
+  "note": "Trail MTB in discesa da Strava al posto dei sentieri di OpenStreetMap (niente sentieri CAI): solo discese più ripide del 6%, niente strade\nPer ogni trail: lunghezza, pendenza, dislivello, versante al sole/ombra e stato del terreno; sulla mappa colorati con lo stato\nCollegamento a Strava col tuo account: Client ID e Secret restano solo sul telefono"
+ },
+ {
+  "version_code": 31,
+  "version_name": "1.30",
+  "data": "23/11/2026",
+  "note": "Strava: guida passo passo per collegare il proprio account (ognuno crea la sua app API su Strava)"
+ },
+ {
+  "version_code": 32,
+  "version_name": "1.31",
+  "data": "23/11/2026",
+  "note": "Strava: molte meno richieste (la zona si cerca con al massimo 20 domande) e niente più tentativi a ripetizione\nSe Strava blocca per troppe richieste, l'app mostra i trail già trovati e riprova da sola solo dopo 15 minuti (o col tasto aggiorna)"
+ },
+ {
+  "version_code": 33,
+  "version_name": "1.32",
+  "data": "23/11/2026",
+  "note": "Strava: i trail sono le tue discese con la stella (Strava non permette più alle app normali di cercare i segmenti per zona)\nMetti la stella ai trail su Strava e compaiono entro 20 km dalla località, con versante e stato del terreno\nMessaggi di errore di Strava più chiari"
+ },
+ {
+  "version_code": 34,
+  "version_name": "1.33",
+  "data": "23/11/2026",
+  "note": "Strava: non resta più salvata una lista vuota (se metti le stelle dopo, le vede subito)\nRiepilogo di cosa arriva da Strava: quante stelle, quante discese vicine, quali segmenti sono esclusi perché non scendono"
+ },
+ {
+  "version_code": 35,
+  "version_name": "1.34",
+  "data": "23/11/2026",
+  "note": "Strava: corretta la lettura della pendenza dei segmenti con la stella (prima venivano scartati tutti)"
+ },
+ {
+  "version_code": 36,
+  "version_name": "1.35",
+  "data": "23/11/2026",
+  "note": "Trail Strava: solo entro 10 km, ordinati dal più vicino; per ogni trail la distanza da qui e la lunghezza ben distinte\nCalcolo del versante più robusto; se non riesce, l'app dice il motivo"
+ },
+ {
+  "version_code": 37,
+  "version_name": "1.36",
+  "data": "24/11/2026",
+  "note": "Mappa \"Dove girare\": molto più ingrandita, inquadra la località e i trail vicini; se la sposti resta dove l'hai messa\nSotto la mappa: legenda dei colori dei trail con il giorno e l'ora a cui si riferiscono\nTerreno: \"umido\" diviso in due gradini, \"umido, poco grip\" e \"umido, buon grip\"\nColori del terreno: caldi quando si gira (giallo asciutto, verde umido), freddi quando non è agibile (azzurrino viscido, azzurro bagnato, blu molle, viola zuppo)\nAl sole asciuga più in fretta dopo la pioggia (tarato su Montescudo: ieri pomeriggio umido con poco grip, oggi a mezzogiorno umido con buon grip)\nNuovo menu a sinistra (☰): ricerca, posizione, ultime ricerche, preferiti, situazione attuale e attività. In alto restano solo il posto e la temperatura\nRadar e mappe Windy lavorano solo quando sono sullo schermo: l'app non si blocca più nelle altre pagine\nTrail più leggeri da disegnare; righe dei 7 giorni che non escono più dallo schermo\nIl radar della Protezione Civile si prepara solo quando arrivi a vederlo, un fotogramma alla volta: niente più blocchi di alcuni secondi quando si carica una località"
+ },
+ {
+  "version_code": 38,
+  "version_name": "1.37",
+  "data": "24/11/2026",
+  "note": "Versione 1.37\n- Tolto il radar della Protezione Civile: resta solo il radar di Windy (più leggero, niente blocchi quando scorri in fondo)."
+ },
+ {
+  "version_code": 39,
+  "version_name": "1.38",
+  "data": "24/11/2026",
+  "note": "Versione 1.38\n- 7 giorni più compatti: temperature una sopra l altra, terreno in una colonna a destra, margini ridotti.\n- Al posto di \"Domani\" il nome del giorno.\n- L icona del giorno mostra la pioggia quando è prevista, anche se il codice diceva solo nuvoloso."
+ },
+ {
+  "version_code": 40,
+  "version_name": "1.39",
+  "data": "24/11/2026",
+  "note": "Versione 1.39\n- Nel menu a sinistra, in basso: la versione installata e \"Cerca aggiornamenti\" per controllare e aggiornare subito."
+ },
+ {
+  "version_code": 41,
+  "version_name": "1.40",
+  "data": "24/11/2026",
+  "note": "Versione 1.40\n- Trail sovrapposti: sulla mappa si vede solo il più lungo; nella lista quello corto dice di quale trail è un pezzo.\n- Colore dei trail calcolato pezzo per pezzo in base al versante su cui passa: due trail nello stesso posto hanno lo stesso colore. Più punti di altimetria per trail (uno ogni 90 m circa)."
+ },
+ {
+  "version_code": 42,
+  "version_name": "1.41",
+  "data": "25/11/2026",
+  "note": "Versione 1.41\n- Icone della pioggia con da 1 a 5 gocce secondo quanto piove (nei 7 giorni, ora per ora e nel confronto).\n- Nei 7 giorni la scritta (pioggia debole / pioggia / pioggia forte) segue i millimetri previsti."
+ },
+ {
+  "version_code": 43,
+  "version_name": "1.42",
+  "data": "25/11/2026",
+  "note": "Versione 1.42\n- Mappe Windy (radar e mare): segnato il punto della località scelta, con il valore sul punto."
+ },
+ {
+  "version_code": 44,
+  "version_name": "1.43",
+  "data": "25/11/2026",
+  "note": "Versione 1.43\n- 7 giorni: grafico delle temperature dei prossimi 15 giorni (minime e massime, con la tendenza).\n- Righe dei giorni più compatte: solo il numero del giorno (niente mese) e niente scritta \"nuvoloso / pioggia\": si capisce dall icona."
+ },
+ {
+  "version_code": 45,
+  "version_name": "1.44",
+  "data": "25/11/2026",
+  "note": "Versione 1.44\n- 7 giorni: icone spostate a sinistra (non finiscono più sotto il termometro).\n- Terreno: quando va a capo, dopo la freccia il pallino va sulla riga sotto insieme al nome."
+ },
+ {
+  "version_code": 46,
+  "version_name": "1.45",
+  "data": "25/11/2026",
+  "note": "Versione 1.45\n- 7 giorni: colonna del terreno a larghezza fissa e allineata a destra; affidabilità sempre sulla riga sotto.\n- 24 ore: le barre della probabilità di pioggia hanno tutte la stessa larghezza."
+ },
+ {
+  "version_code": 47,
+  "version_name": "1.46",
+  "data": "26/11/2026",
+  "note": "Versione 1.46\n- 7 giorni: vento, onde e neve delle attività spostati nella colonna di destra (sotto al terreno).\n- 24 ore: toccando un orario si apre l elenco delle previsioni di quell ora per tutte le fonti."
+ },
+ {
+  "version_code": 48,
+  "version_name": "1.47",
+  "data": "26/11/2026",
+  "note": "Versione 1.47\n- 24 ore: la barra sotto ogni ora ora indica quante fonti sono d accordo con l icona mostrata (pioggia o non pioggia). Verde = quasi tutte d accordo, arancio = metà circa, rosso = poche."
+ },
+ {
+  "version_code": 49,
+  "version_name": "1.48",
+  "data": "26/11/2026",
+  "note": "Versione 1.48\n- Barra in basso (24 ore, 7 giorni, ...) alzata di circa mezzo centimetro.\n- 24 ore e 7 giorni: colore secondo quante fonti sono d accordo con l icona: 6-7 verde, 4-5 verde chiaro, 2-3 arancio, 0-1 rosso."
+ },
+ {
+  "version_code": 50,
+  "version_name": "1.49",
+  "data": "26/11/2026",
+  "note": "Versione 1.49\n- Tornano sempre visibili i pulsanti del telefono (◁ ○ □); la barra dell app (24 ore, 7 giorni, ...) sta subito sopra."
+ },
+ {
+  "version_code": 51,
+  "version_name": "1.50",
+  "data": "29/11/2026",
+  "note": "Versione 1.50\n- Terreno: l asciugatura ora dipende da quanta acqua evapora davvero (sole, vento, temperatura, stagione) e non più da un numero fisso di ore di luce. D inverno un gradino ogni giorno circa al sole, molto più lento all ombra; d estate col garbino resta veloce. Col sottosuolo pieno d acqua asciuga ancora più piano."
+ },
+ {
+  "version_code": 52,
+  "version_name": "1.51",
+  "data": "01/12/2026",
+  "note": "Versione 1.51\n- Terreno: nuova soglia \"umido, grip medio\" tra poco grip e buon grip (verde intermedio).\n- Ritoccata la velocità di asciugatura da bagnato e viscido (tarata su Montescudo e Fossombrone)."
+ },
+ {
+  "version_code": 53,
+  "version_name": "1.52",
+  "data": "02/12/2026",
+  "note": "Versione 1.52\n- Terreno gelato solo con l aria a -2 gradi o meno per almeno 3 ore di fila (0 e -1 non bastano).\n- Quando è gelato il terreno non asciuga; al disgelo la superficie diventa viscida."
+ },
+ {
+  "version_code": 54,
+  "version_name": "1.53",
+  "data": "03/12/2026",
+  "note": "Versione 1.53\n- 7 giorni: il terreno è mostrato con due barre ora per ora (sopra versante al sole, sotto versante in ombra), come nelle 24 ore. Colonna più larga."
+ },
+ {
+  "version_code": 55,
+  "version_name": "1.54",
+  "data": "03/12/2026",
+  "note": "Versione 1.54\n- 7 giorni: barre del terreno più strette, con la sola tacca di mezzogiorno."
+ },
+ {
+  "version_code": 56,
+  "version_name": "1.55",
+  "data": "03/12/2026",
+  "note": "Versione 1.55\n- 7 giorni nelle località di mare: termometri colorati per l altezza delle onde e per il vento (pieno e viola con mare grosso, 2,5 m, o vento forte, 30 nodi)."
+ },
+ {
+  "version_code": 57,
+  "version_name": "1.56",
+  "data": "03/12/2026",
+  "note": "Versione 1.56\n- Mare, 7 giorni: vento e onde mostrano il picco della giornata (l ora con più vento / onde più alte) con l orario; i termometri seguono il picco."
+ },
+ {
+  "version_code": 58,
+  "version_name": "1.57",
+  "data": "03/12/2026",
+  "note": "Versione 1.57\n- Terreno: dove c e una stazione meteo vicina alla stessa quota (ARPAE in Emilia-Romagna, aeroporti nel resto d Italia) il calcolo usa la temperatura misurata invece di quella prevista, e corregge le ore successive. Sotto il grafico del terreno c e scritto quale stazione viene usata."
+ },
+ {
+  "version_code": 59,
+  "version_name": "1.58",
+  "data": "03/12/2026",
+  "note": "Versione 1.58\n- Terreno nelle Marche: usa anche le stazioni Agrometeo della Regione Marche (AMAP) per correggere i giorni passati. Pubblicano i dati il giorno dopo, quindi per le ultime ore vale la previsione."
+ },
+ {
+  "version_code": 60,
+  "version_name": "1.59",
+  "data": "03/12/2026",
+  "note": "Versione 1.59\n- Terreno gelato: si guarda la temperatura della superficie del terreno (sotto -1 gradi per almeno 3 ore), non solo quella dell aria. Nelle notti serene e secche il terreno gela anche con l aria a 0 / +1 gradi (verificato a Montescudo il 3 dicembre)."
+ },
+ {
+  "version_code": 61,
+  "version_name": "1.60",
+  "data": "04/12/2026",
+  "note": "Versione 1.60\n- In alto la temperatura di adesso è quella misurata dalla stazione vicina (se c e una misura dell ultima ora e mezza), non quella prevista. Sotto c e scritto dove è stata misurata e quanto prevedevano i modelli. Anche la minima di oggi tiene conto delle misure."
+ },
+ {
+  "version_code": 62,
+  "version_name": "1.61",
+  "data": "05/12/2026",
+  "note": "Versione 1.61\n- Terreno: usa la temperatura della superficie vista dal satellite Meteosat (EUMETSAT, un dato all ora) per decidere se di notte ha gelato e quando si scongela (al sole appena la superficie supera lo zero). Senza satellite (nuvole, vicino al mare, ore future) usa la stima dell app.\n- Gelo: gela anche il terreno che sembra asciutto. Dopo il disgelo al sole umido con grip medio, all ombra viscido. All ombra il ghiaccio resta più a lungo.\n- Asciugatura da molle e bagnato un po più veloce."
+ },
+ {
+  "version_code": 63,
+  "version_name": "1.62",
+  "data": "05/12/2026",
+  "note": "Versione 1.62\n- In alto, sotto il nome del posto: temperatura del terreno vista dal satellite con l ora dell ultimo dato (di solito 1-2 ore fa) e se è gelato."
+ },
+ {
+  "version_code": 64,
+  "version_name": "1.63",
+  "data": "05/12/2026",
+  "note": "Versione 1.63\n- Ricerca: oltre ai comuni e alle frazioni trova anche cime, parchi, strade e posti di OpenStreetMap (es. le Cesane).\n- Mappa \"Dove girare\": tieni premuto su un punto per vedere previsioni e terreno proprio lì."
+ },
+ {
+  "version_code": 65,
+  "version_name": "1.64",
+  "data": "05/12/2026",
+  "note": "Versione 1.64\n- Dopo il radar: mappa della temperatura del terreno vista dal satellite Meteosat, con le ultime 48 ore (avanti, indietro, animazione)."
+ },
+ {
+  "version_code": 66,
+  "version_name": "1.65",
+  "data": "05/12/2026",
+  "note": "Versione 1.65\n- Menu: \"Cerca sulla mappa\" apre una mappa a tutto schermo (cartina o satellite) ingrandibile fino al dettaglio dei sentieri: tocchi il punto e \"Usa questo punto\".\n- Radar Windy aperto già più vicino (Windy non permette di ingrandire oltre un certo livello)."
+ },
+ {
+  "version_code": 67,
+  "version_name": "1.66",
+  "data": "05/12/2026",
+  "note": "Versione 1.66\n- Radar Windy di nuovo con lo zoom di prima."
+ },
+ {
+  "version_code": 68,
+  "version_name": "1.67",
+  "data": "08/12/2026",
+  "note": "Versione 1.67\n- Terreno: col dato del satellite basta che la superficie stia sotto zero per 2 ore per segnare il gelo (prima serviva -1 per 3 ore).\n- Nuovo riquadro \"Ultime 24 ore\" sopra il grafico del terreno: se ha gelato e in che ore (sole e ombra), la pioggia caduta e lo stato di adesso."
+ },
+ {
+  "version_code": 69,
+  "version_name": "1.68",
+  "data": "10/12/2026",
+  "note": "Versione 1.68\n- Nuovi widget per la schermata home: Terreno, Vento, Onde, Neve, Meteo 24 ore, Meteo 7 giorni. Quando lo aggiungi scegli il luogo tra i preferiti; toccandolo si apre l'app su quel luogo. Si aggiornano quando apri l'app, da soli circa ogni 2 ore e con il tasto ↻.\n- Riquadro \"ultime 24 ore\" più semplice: solo se ha gelato e se ha piovuto (qualche goccia, poco, moderatamente, acquazzone, diluviato e i mm)."
+ },
+ {
+  "version_code": 70,
+  "version_name": "1.69",
+  "data": "10/12/2026",
+  "note": "Versione 1.69\n- Widget: nuova rotellina ⚙ per cambiare cosa mostra (terreno, vento, onde, neve, 24 ore, 7 giorni) e il luogo, senza togliere il widget."
+ },
+ {
+  "version_code": 71,
+  "version_name": "1.70",
+  "data": "12/12/2026",
+  "note": "Versione 1.70\n- Widget: il tasto ↻ ora aggiorna davvero, subito, con un avviso in basso (\"Aggiorno i widget…\" e poi \"Widget aggiornati\").\n- Widget: aggiornamento automatico ogni 2 ore più affidabile (anche col telefono in riposo e dopo il riavvio).\n- Nella rotellina ⚙: ora dell'ultimo aggiornamento automatico e tasto per togliere il risparmio batteria all'app.\n- Widget Meteo 24 ore: ogni 2 ore invece di ogni 3."
+ },
+ {
+  "version_code": 72,
+  "version_name": "1.71",
+  "data": "15/12/2026",
+  "note": "Versione 1.71\n- Nebbia: nuova icona (nuvola con le righe della nebbia) al posto del riquadro grigio che non si capiva, anche nei widget."
+ },
+ {
+  "version_code": 73,
+  "version_name": "1.72",
+  "data": "18/12/2026",
+  "note": "Versione 1.72\n- Storico: dalla vista 24 ore, su \"Oggi\" tocca ‹ per tornare indietro: ore già passate di oggi e i 4 giorni precedenti, ora per ora, con pioggia, neve, temperatura e terreno.\n- Pioggia misurata dalla stazione più vicina (sempre con nome e distanza): ARPAE Emilia-Romagna, Meteotrentino, MeteoSvizzera, GeoSphere Austria, Agrometeo Marche (dati del giorno dopo).\n- Dove non c'è una stazione entro 10 km: stima del radar della Protezione Civile (radar + pluviometri), in tutta Italia.\n- Il terreno si calcola con la pioggia misurata al posto di quella prevista."
+ },
+ {
+  "version_code": 74,
+  "version_name": "1.73",
+  "data": "18/12/2026",
+  "note": "Versione 1.73\n- Storico ben riconoscibile (bordo viola e scritta STORICO).\n- Nello storico icone, pioggia e temperature vengono dalla stazione misurata (o dal radar); la previsione resta solo come confronto in piccolo."
+ },
+ {
+  "version_code": 75,
+  "version_name": "1.74",
+  "data": "18/12/2026",
+  "note": "Versione 1.74\n- Satellite: se è nuvoloso lo dice (\"nuvole, non vede il terreno\") con l'ultimo dato e il giorno.\n- Storico: temperatura del terreno vista dal satellite (🛰️) nelle ore col cielo sereno, accanto a quella dell'aria misurata."
+ },
+ {
+  "version_code": 76,
+  "version_name": "1.75",
+  "data": "18/12/2026",
+  "note": "Versione 1.75\n- Storico: stato del terreno allineato a sinistra, icone del sole e dell'ombra incolonnate."
+ },
+ {
+  "version_code": 77,
+  "version_name": "1.76",
+  "data": "18/12/2026",
+  "note": "Versione 1.76\n- Storico: solo i dati misurati, senza i valori previsti per confronto."
+ },
+ {
+  "version_code": 78,
+  "version_name": "1.77",
+  "data": "18/12/2026",
+  "note": "Versione 1.77\n- Terreno: la pioggia caduta resta sulla superficie finché non evapora. Di notte non asciuga più: una pioggerella notturna lascia il terreno viscido fino a quando sole e vento lo asciugano.\n- Terreno di oggi: le ore già passate usano la pioggia vera (stazione o radar), la previsione vale solo per le ore che devono ancora venire."
+ },
+ {
+  "version_code": 79,
+  "version_name": "1.78",
+  "data": "18/12/2026",
+  "note": "Versione 1.78\n- Terreno: se il satellite non vede il terreno (nuvole) il sole previsto non conta; se lo vede (sereno) il sole conta.\n- Terreno: dopo una pioggia misurata asciuga poco per 3 ore (aria satura), anche se la previsione dà sole.\n- Terreno: una pioggerella (meno di 3 mm in 24 ore) porta al massimo a \"viscido\", non a bagnato."
+ },
+ {
+  "version_code": 80,
+  "version_name": "1.79",
+  "data": "18/12/2026",
+  "note": "Versione 1.79\n- Ricerca: ogni risultato ha la provincia per esteso tra parentesi, poi regione e nazione (es. Montescudo (Rimini) Emilia-Romagna, Italia). Nomi di OpenStreetMap tradotti in italiano.\n- In alto accanto al nome del posto c'è la sigla della provincia (es. Montescudo (RN))."
+ },
+ {
+  "version_code": 81,
+  "version_name": "1.80",
+  "data": "18/12/2026",
+  "note": "Versione 1.80\n- Ricerca: prima i posti in Italia, poi \"Nel resto del mondo\".\n- Ricerca: la lista dei risultati si scorre e finisce sopra la tastiera."
+ },
+ {
+  "version_code": 82,
+  "version_name": "1.81",
+  "data": "18/12/2026",
+  "note": "Versione 1.81\n- 7 giorni: legenda dei colori del terreno sotto l'elenco, solo con gli stati che compaiono nei giorni mostrati."
+ },
+ {
+  "version_code": 83,
+  "version_name": "1.82",
+  "data": "19/12/2026",
+  "note": "Versione 1.82\n- Storico: temperatura del terreno al sole e all'ombra accanto allo stato; temperatura dell'aria misurata con il decimale.\n- Storico: l'icona del cielo segue il satellite (non vede il terreno = coperto)."
+ },
+ {
+  "version_code": 84,
+  "version_name": "1.83",
+  "data": "20/12/2026",
+  "note": "Versione 1.83\n- Nuvole dal satellite Meteosat ogni 10 minuti (EUMETSAT): sotto il nome del posto vedi com'è il cielo adesso (sereno, nuvole sparse, coperto).\n- Il terreno usa le nuvole viste davvero nelle ultime ore per decidere quanto sole c'è stato (e per la prossima ora).\n- Storico: l'icona del cielo segue le immagini ogni 10 minuti."
+ },
+ {
+  "version_code": 85,
+  "version_name": "1.84",
+  "data": "20/12/2026",
+  "note": "Versione 1.84\n- Pioggia in tempo reale dal satellite Meteosat (EUMETSAT, ogni 10 minuti): sotto il nome del posto compare \"piove, ~X mm/h alle hh:mm\" quando sta piovendo.\n- Dove non ci sono pluviometri né radar (per esempio all'estero) storico e terreno usano la pioggia stimata dal satellite invece della previsione."
+ },
+ {
+  "version_code": 86,
+  "version_name": "1.85",
+  "data": "20/12/2026",
+  "note": "Versione 1.85\n- Pioggia dal satellite: dove c'è un pluviometro vicino o il radar comandano loro, il satellite non dice più \"piove\".\n- Scartati i dati del satellite di bassa qualità (di notte con nuvole spesse segnava pioggia che non c'era)."
+ },
+ {
+  "version_code": 87,
+  "version_name": "1.86",
+  "data": "20/12/2026",
+  "note": "Versione 1.86\n- Barra in alto più scura, sempre visibile in cima quando scorri.\n- Vento adesso nella barra: misurato dalla stazione vicina (ARPAE o aeroporto) con direzione, altrimenti quello previsto.\n- Scritte e icone più grandi in tutta l'app; preferiti più evidenti; la riga sotto il nome va a capo.\n- Terreno: il vento asciuga di più (anche di notte) e la pioggia di ieri già asciugata non conta più come se fosse appena caduta.\n- Toccando un widget l'app va alla sua località solo in quel momento: dopo un aggiornamento o un riavvio resta sulla località che stavi guardando."
+ },
+ {
+  "version_code": 88,
+  "version_name": "1.87",
+  "data": "20/12/2026",
+  "note": "Versione 1.87\n- Terreno: due gradini nuovi fra \"viscido\" e \"umido, poco grip\": \"viscido, poco grip\" e \"viscido in alcuni punti\".\n- Il versante in ombra, quando il vento arriva da dietro, asciuga molto meno: col sole e il vento il lato al sole asciuga molte volte più in fretta."
+ },
+ {
+  "version_code": 89,
+  "version_name": "1.88",
+  "data": "20/12/2026",
+  "note": "Versione 1.88\n- Barra in alto più bassa: menu, nome, icona e temperatura sulla stessa riga, e le scritte sotto usano tutta la larghezza.\n- Testi del satellite e del vento più corti."
+ },
+ {
+  "version_code": 90,
+  "version_name": "1.89",
+  "data": "20/12/2026",
+  "note": "Versione 1.89\n- Storico: ogni riga è l'ora che inizia a quell'orario (la riga 14 = dalle 14:00 alle 15:00). Prima la pioggia caduta fra le 14 e le 15 compariva alla riga 15."
+ },
+ {
+  "version_code": 91,
+  "version_name": "1.90",
+  "data": "20/12/2026",
+  "note": "Versione 1.90\n- Terreno: il sole sul pendio è calcolato nell'ora giusta (prima era sfasato di un'ora in avanti).\n- Terreno e storico: le nuvole viste dal satellite contano nell'ora in cui ci sono state (prima un'ora prima)."
+ },
+ {
+  "version_code": 92,
+  "version_name": "1.91",
+  "data": "20/12/2026",
+  "note": "Versione 1.91\n- Terreno: \"umido, poco grip\" si chiama ora \"umido, basso grip\" (per distinguerlo da \"viscido, poco grip\")."
+ },
+ {
+  "version_code": 93,
+  "version_name": "1.92",
+  "data": "20/12/2026",
+  "note": "Versione 1.92\n- Terreno: colori dal bagnato al viscido sfumati dal viola (zuppo) all azzurrino (viscido in alcuni punti), cosi si capisce meglio quanto e bagnato."
+ },
+ {
+  "version_code": 94,
+  "version_name": "1.93",
+  "data": "20/12/2026",
+  "note": "Versione 1.93\n- Terreno: gelato ora e grigio chiaro."
+ },
+ {
+  "version_code": 95,
+  "version_name": "1.94",
+  "data": "20/12/2026",
+  "note": "Versione 1.94\n- Vento in alto: sempre della stazione vicina al posto che stai guardando, con la distanza da quel posto (es. \"Mulazzano a 4 km\"). Se la stazione e lontana usa il vento previsto."
+ },
+ {
+  "version_code": 96,
+  "version_name": "1.95",
+  "data": "21/12/2026",
+  "note": "Versione 1.95\n- Previsione pesata: ogni fonte conta in base a quanto ci prende in quel posto (pagella); le migliori contano molto di piu.\n- Toccando un ora: fonti in ordine dalla piu attendibile, con la previsione pesata in cima.\n- In alto: se il pluviometro vicino misura pioggia scrive \"piove\" con stazione e distanza, e l icona diventa pioggia."
+ },
+ {
+  "version_code": 97,
+  "version_name": "1.96",
+  "data": "21/12/2026",
+  "note": "Barra in alto: icona e scritta mostrano il tempo di adesso, non la previsione. Comandano il pluviometro vicino (se piove davvero) e il satellite delle nuvole (sereno, nuvole sparse, coperto); la previsione si usa solo dove mancano le misure. La temperatura misurata si usa anche da stazioni fino a 12 km, riportata alla quota del posto."
+ },
+ {
+  "version_code": 98,
+  "version_name": "1.97",
+  "data": "21/12/2026",
+  "note": "Previsione pesata ora per ora: l'elenco delle ore ora corrisponde al dettaglio dell'ora. Se la pesata dice asciutto, l'ora è asciutta (niente gocce, niente mm); se dice pioggia mostra i mm pesati. Sotto c'è quanta parte del peso è d'accordo, al posto del conteggio delle fonti."
+ },
+ {
+  "version_code": 99,
+  "version_name": "1.98",
+  "data": "21/12/2026",
+  "note": "Previsione pesata con pesi diversi per ogni grandezza, presi da un anno di prove a Montescudo: la temperatura conta soprattutto ICON, ICON-2I e AROME; il vento soprattutto UKMO e ICON-2I; il cielo (sereno, nuvoloso, coperto) soprattutto ECMWF. Pioggia sì o no resta decisa dalla pagella del posto. Anche massime e minime del giorno usano i pesi della temperatura."
+ },
+ {
+  "version_code": 100,
+  "version_name": "1.99",
+  "data": "21/12/2026",
+  "note": "Dove non c'è la pagella (nessun pluviometro ARPAE vicino, per esempio Cesane, Marche, estero): la pioggia resta la media di tutte le fonti, ma temperatura, vento e cielo usano i pesi fissi per grandezza, che nelle prove sbagliano meno della media. Anche massime e minime del giorno."
+ },
+ {
+  "version_code": 101,
+  "version_name": "2.00",
+  "data": "21/12/2026",
+  "note": "Elenco delle ore: l'accordo tra le fonti ora è scritto corto, 🤝 85% (pesata) o 🤝 5/7 (media), senza andare a capo."
+ },
+ {
+  "version_code": 102,
+  "version_name": "2.01",
+  "data": "21/12/2026",
+  "note": "Barra in alto più corta: prima riga piove / ha smesso / cielo (e il gelo del suolo solo se c'è), seconda riga vento e una sola stazione con l'ora. I dettagli completi (pluviometro, vento, satellite, suolo) sono nel menu, sotto Adesso."
+ },
+ {
+  "version_code": 103,
+  "version_name": "2.02",
+  "data": "24/12/2026",
+  "note": "Widget: mentre si aggiornano (tasto ↻) il telefono non si blocca più. Prima una finestra trasparente a tutto schermo impediva di scorrere e toccare le icone finché l'aggiornamento non finiva; ora c'è solo l'avviso in basso. Se la rete non risponde, il tentativo si ferma dopo 60 secondi invece di 90."
+ },
+ {
+  "version_code": 104,
+  "version_name": "2.03",
+  "data": "24/12/2026",
+  "note": "Terreno: d'inverno il sole asciuga meno e il vento di più (Montescudo 24/12: sole ma calmo, il lato al sole era ancora bagnato e viscido in alcuni punti, l'app diceva asciutto). Le nuvole viste dal satellite vengono ricordate per 48 ore invece di 12, così i giorni coperti non asciugano."
+ },
+ {
+  "version_code": 105,
+  "version_name": "2.04",
+  "data": "24/12/2026",
+  "note": "Widget: il tasto ↻ ora aggiorna con un servizio e una notifica \"Aggiorno i widget…\" e non apre più niente sopra la home, quindi il telefono resta sempre usabile (prima, su Android 14 e successivi, la home restava bloccata finché non finiva).\nTerreno: la pioggia misurata dal pluviometro viene ricordata per 10 giorni (le reti ne danno solo 2-3): così il terreno sa anche della pioggia di qualche giorno fa invece di affidarsi al modello."
+ },
+ {
+  "version_code": 106,
+  "version_name": "2.05",
+  "data": "25/12/2026",
+  "note": "Terreno: per i pluviometri ARPAE l'app prende dal server anche la pioggia misurata degli ultimi 10 giorni, non solo delle ultime 2-3 giornate. Così sa della pioggia di qualche giorno fa (Montescudo: quella del 18-21 dicembre) e non dice più asciutto quando il terreno è ancora bagnato."
+ },
+ {
+  "version_code": 107,
+  "version_name": "2.06",
+  "data": "25/12/2026",
+  "note": "Terreno: corretto il passaggio fra i gradini (suggerimento di Codex): negli stati viscidi l'asciugatura ora conta sempre e, se basta, il terreno può scendere più gradini in un'ora. Il sottosuolo non si asciuga più come se avesse radici. La temperatura misurata viene presa dalla stazione vicina in collina (es. Monte Colombo per Montescudo) e riportata alla quota del posto, invece che dall'aeroporto sul mare. Il calcolo si rifà quando arrivano dati di pioggia nuovi.\nStorico: nelle ore senza pioggia non c'è più \"asciutto\" ma com'era il tempo: aria molto umida, umido, possibile nebbia, possibile brina o rugiada, oppure il cielo, con l'umidità; nel riepilogo le ore con umidità ≥90%. L'ora in corso è segnata."
+ },
+ {
+  "version_code": 108,
+  "version_name": "2.07",
+  "data": "25/12/2026",
+  "note": "Terreno: per le ore passate il sole viene dal satellite Meteosat (Open-Meteo, ogni 10 minuti), non più dal modello: i giorni coperti non asciugano più per sbaglio, in tutta Europa. In pianura il terreno è trattato come piano (niente \"lato sole\" e \"lato ombra\" finti per il vento).\nStorico: in Emilia-Romagna l'umidità è quella misurata dalla stazione ARPAE vicina (es. Mulazzano per Montescudo), anche per brina e rugiada; altrove resta stimata."
+ },
+ {
+  "version_code": 109,
+  "version_name": "2.08",
+  "data": "25/12/2026",
+  "note": "Previsione pesata: lontano dalla Romagna il vento torna a pesi uguali fra i modelli (in una prova su Innsbruck, Monaco e Lugano i pesi tarati a Montescudo facevano peggio della media); la temperatura resta pesata, perché anche lì faceva meglio della media."
+ },
+ {
+  "version_code": 110,
+  "version_name": "2.09",
+  "data": "25/12/2026",
+  "note": "Previsione pesata lontano dalla Romagna: temperatura e vento usano i pesi ricavati da un anno di dati su 18 stazioni di Austria, Germania e Svizzera (pianura, laghi, valli, montagna), che in quei posti fanno meglio della media in 13-16 casi su 18. In Romagna restano i pesi di Montescudo."
+ },
+ {
+  "version_code": 111,
+  "version_name": "2.10",
+  "data": "25/12/2026",
+  "note": "Terreno: il controllo della pianura ora guarda il rilievo nel raggio di 1,5 km e non solo il punto del paese (Montescudo, che sta su un colle, risultava per sbaglio in pianura e il lato al sole restava troppo bagnato)."
+ },
+ {
+  "version_code": 112,
+  "version_name": "2.11",
+  "data": "25/12/2026",
+  "note": "Ritocchi: nello storico l'umidità sta su una riga sola; nella barra in alto la scritta del cielo usa le stesse soglie dell'icona (prima l'icona poteva dire poco nuvoloso e la scritta sereno)."
+ },
+ {
+  "version_code": 113,
+  "version_name": "2.12",
+  "data": "25/12/2026",
+  "note": "Storico: tolta la colonna dello stato del terreno a destra (c'è già il grafico sotto), che stringeva il testo; al suo posto il vento dell'ora, come nelle previsioni."
+ },
+ {
+  "version_code": 114,
+  "version_name": "2.13",
+  "data": "25/12/2026",
+  "note": "Storico: colonne riproporzionate, la descrizione del tempo ha più spazio e va a capo meno."
+ },
+ {
+  "version_code": 115,
+  "version_name": "2.14",
+  "data": "25/12/2026",
+  "note": "Storico: vento su due righe in una colonna più stretta, descrizione del tempo più corta e più larga: si legge senza andare a capo più volte."
+ },
+ {
+  "version_code": 116,
+  "version_name": "2.15",
+  "data": "25/12/2026",
+  "note": "Previsione pesata: provati i pesi anche su 11 stazioni ARPAE per un anno. Temperatura: ovunque, Romagna compresa, i pesi presi da 29 stazioni (vanno come quelli di Montescudo per domani e meglio per dopodomani). Vento: pesi leggeri, quasi una media, perché nessun sistema di pesi lo migliora davvero."
+ },
+ {
+  "version_code": 117,
+  "version_name": "2.16",
+  "data": "25/12/2026",
+  "note": "Storico: margini laterali più stretti e colonne ritoccate per dare più spazio al testo; al posto delle emoji di nebbia e umidità (che su molti telefoni sembrano quadratini) piccole icone disegnate chiare."
+ },
+ {
+  "version_code": 118,
+  "version_name": "2.17",
+  "data": "25/12/2026",
+  "note": "Storico: icona della nebbia a onde e frasi più corte (es. molto umido · forse rugiada), così stanno su una riga."
+ },
+ {
+  "version_code": 119,
+  "version_name": "2.18",
+  "data": "25/12/2026",
+  "note": "Terreno: nuovo stato \"quasi asciutto\" (giallo-verde) fra \"umido, buon grip\" e \"asciutto\": il terreno non passa più ad asciutto così in fretta."
+ },
+ {
+  "version_code": 120,
+  "version_name": "2.19",
+  "data": "25/12/2026",
+  "note": "Terreno d'inverno: rugiada, brina e nebbia (anche col cielo coperto e l'aria satura) riportano un terreno asciutto a \"quasi asciutto\", e a dicembre gli ultimi passi verso l'asciutto sono più lenti."
+ },
+ {
+  "version_code": 121,
+  "version_name": "2.20",
+  "data": "25/12/2026",
+  "note": "Storico: se il pluviometro principale non ha registrato niente ma una stazione vicina sì (le pioggerelle sotto gli 0,2 mm a volte scattano solo da una parte), compare \"qualche goccia vicino\" con il nome della stazione. Anche per i giorni passati, grazie alla pagella."
+ },
+ {
+  "version_code": 122,
+  "version_name": "2.21",
+  "data": "25/12/2026",
+  "note": "Terreno: conta solo la superficie. Fino a circa 1 cm di pioggia su terreno asciutto viene assorbita (viscido subito, poi asciuga in poche ore da primavera a inizio autunno), quella in più fa bagnato, molle o zuppo; sul fango già zuppo altra pioggia non cambia niente. Il tipo di terra (argilla, sabbia) arriva da solo dalle mappe dei suoli. Storico fino a 10 giorni fa, con temperatura e umidità misurate dove ci sono le stazioni ARPAE."
+ },
+ {
+  "version_code": 123,
+  "version_name": "2.22",
+  "data": "26/12/2026",
+  "note": "Webcam dei preferiti: dal menu o dal pulsante sotto le 24 ore, dalla più vicina, con distanza, quota e ora dello scatto. Nebbia vera: visibilità dell'aeroporto e umidità misurata alla quota giusta, in alto e nello storico. Con la nebbia il terreno non asciuga e si bagna un filo."
+ },
+ {
+  "version_code": 124,
+  "version_name": "2.23",
+  "data": "26/12/2026",
+  "note": "Webcam: pagina a parte (pulsante 📷 in basso) per ogni preferito, con mappa, immagini grandi, ora dello scatto, distanza e quota. Le webcam dello stesso posto sono in una scheda sola da sfogliare. Toccando un'immagine si vede a tutto schermo, con le ultime 24 ore e i 30 giorni."
+ },
+ {
+  "version_code": 125,
+  "version_name": "2.24",
+  "data": "26/12/2026",
+  "note": "Webcam: ora valgono per il luogo che stai guardando, preferito o solo cercato. Riquadro \"Webcam vicine\" nella pagina delle 24 ore e pagina completa col pulsante 📷 in basso. Toccando \"dov'è\" si apre la mappa con il tuo luogo, la webcam, i km e la quota."
+ },
+ {
+  "version_code": 126,
+  "version_name": "2.25",
+  "data": "26/12/2026",
+  "note": "Webcam: sistemato il filmato delle ultime 24 ore (l'immagine si ripeteva)."
+ },
+ {
+  "version_code": 127,
+  "version_name": "2.26",
+  "data": "26/12/2026",
+  "note": "Tasto indietro sistemato sui telefoni con Android 16: chiude la webcam, il radar a tutto schermo o il menu invece di uscire dall'app."
+ },
+ {
+  "version_code": 128,
+  "version_name": "2.27",
+  "data": "26/12/2026",
+  "note": "Webcam: in fondo alla pagina delle 24 ore, dopo il radar Windy; toccandone una si apre la pagina webcam. Lì la mappa resta ferma in alto e la webcam che stai guardando è verde anche sulla mappa. Tolti il pulsante Webcam e la riga dei preferiti. Temperatura del terreno dal satellite chiusa a una riga: toccala per aprirla."
+ },
+ {
+  "version_code": 129,
+  "version_name": "2.28",
+  "data": "26/12/2026",
+  "note": "Aggiornamenti anche senza la VPS: l'app li cerca sulla VPS e su GitHub, e prende la versione più recente."
+ },
+ {
+  "version_code": 130,
+  "version_name": "2.29",
+  "data": "26/12/2026",
+  "note": "Webcam: oltre a quelle di Windy ci sono anche quelle di altri siti, per ogni località. Sono in azzurro sulla mappa, con distanza e quota, e si aprono sul loro sito."
+ },
+ {
+  "version_code": 131,
+  "version_name": "2.30",
+  "data": "26/12/2026",
+  "note": "Webcam: oltre a quelle di Windy ci sono anche quelle di altri siti, per ogni località. Sono in azzurro sulla mappa, con distanza e quota, e si aprono sul loro sito. Ne compaiono di più rispetto alla 2.29."
+ },
+ {
+  "version_code": 132,
+  "version_name": "2.31",
+  "data": "26/12/2026",
+  "note": "Webcam: l'elenco di quelle degli altri siti si aggiorna da solo ogni settimana, senza installare una versione nuova."
+ },
+ {
+  "version_code": 133,
+  "version_name": "2.32",
+  "data": "26/12/2026",
+  "note": "Corretto: riaprendo l'app a volte tornava su Rimini invece che sull'ultima località scelta. Ora località, preferiti, ricerche recenti e accesso a Strava vengono salvati subito."
+ },
+ {
+  "version_code": 134,
+  "version_name": "2.33",
+  "data": "27/12/2026",
+  "note": "Webcam: l'immagine aperta si può ingrandire, con due dita, con il doppio tocco o con i pulsanti + e −. I pulsanti funzionano anche sui filmati delle 24 ore e dei 30 giorni."
+ },
+ {
+  "version_code": 135,
+  "version_name": "2.34",
+  "data": "27/12/2026",
+  "note": "Webcam: toccando una foto si apre dentro l'app la pagina del sito della webcam, a piena qualità e con lo zoom a due dita. Mappa, 24 ore e 30 giorni sono sempre sotto."
+ },
+ {
+  "version_code": 136,
+  "version_name": "2.35",
+  "data": "27/12/2026",
+  "note": "Webcam: toccando una foto si apre dentro l'app la pagina del sito della webcam, a piena qualità e con lo zoom a due dita, già ferma sull'immagine. Mappa, 24 ore e 30 giorni sono sempre sotto."
+ },
+ {
+  "version_code": 137,
+  "version_name": "2.36",
+  "data": "27/12/2026",
+  "note": "Webcam: toccando una foto si vede solo l'immagine presa dal sito della webcam, a piena qualità e con lo zoom a due dita, senza il resto della pagina. Se il sito non risponde c'è sempre l'ultima immagine su Windy."
+ },
+ {
+  "version_code": 138,
+  "version_name": "2.37",
+  "data": "27/12/2026",
+  "note": "Webcam: toccando una foto si vede solo l'immagine presa dal sito della webcam, a piena qualità e con lo zoom a due dita, senza il resto della pagina. Se il sito non risponde c'è sempre l'ultima immagine su Windy."
+ },
+ {
+  "version_code": 139,
+  "version_name": "2.38",
+  "data": "27/12/2026",
+  "note": "Webcam: toccando una foto si vede solo l'immagine presa dal sito della webcam, a piena qualità e con lo zoom a due dita, senza il resto della pagina. Se il sito non risponde c'è sempre l'ultima immagine su Windy."
+ },
+ {
+  "version_code": 140,
+  "version_name": "2.39",
+  "data": "27/12/2026",
+  "note": "Webcam: toccando una foto si vede solo l'immagine presa dal sito della webcam, a piena qualità e con lo zoom a due dita, senza il resto della pagina. Se il sito non risponde c'è sempre l'ultima immagine su Windy."
+ },
+ {
+  "version_code": 141,
+  "version_name": "2.40",
+  "data": "27/12/2026",
+  "note": "Webcam: quella che hai davanti nell'elenco e le vicine si preparano da sole mentre scorri, così quando la tocchi l'immagine del sito è spesso già pronta. Con i dati del telefono ne prepara una sola alla volta, per non consumare."
+ },
+ {
+  "version_code": 142,
+  "version_name": "2.41",
+  "data": "27/12/2026",
+  "note": "Webcam: quella che hai davanti nell'elenco e le vicine si preparano da sole mentre scorri, così quando la tocchi l'immagine del sito è spesso già pronta. Con i dati del telefono ne prepara una sola alla volta, per non consumare."
+ },
+ {
+  "version_code": 143,
+  "version_name": "2.42",
+  "data": "27/12/2026",
+  "note": "Webcam: appena scendi fino alle webcam, sotto il radar di Windy, le prime due si preparano da sole. Toccandone una si apre subito l'immagine presa dal sito; chiudendola resta l'elenco."
+ },
+ {
+  "version_code": 144,
+  "version_name": "2.43",
+  "data": "27/12/2026",
+  "note": "Webcam: appena scendi fino alle webcam, sotto il radar di Windy, le prime due si preparano da sole. Toccandone una si apre subito l'immagine presa dal sito; chiudendola resta l'elenco."
+ },
+ {
+  "version_code": 145,
+  "version_name": "2.44",
+  "data": "27/12/2026",
+  "note": "Terreno: d'inverno, dal grip medio in poi asciuga più piano (prima diceva quasi asciutto quando era ancora umido) e di notte quasi non asciuga. Con il vento forte resta veloce come prima."
+ },
+ {
+  "version_code": 146,
+  "version_name": "2.45",
+  "data": "27/12/2026",
+  "note": "Terreno: d'inverno, se c'è foschia o il sole non batte, l'aria è umida e non c'è vento, il trail resta com'è e non asciuga. Dal grip medio in poi asciuga comunque più piano."
+ },
+ {
+  "version_code": 147,
+  "version_name": "2.46",
+  "data": "31/12/2026",
+  "note": "Terreno: corretto il salto da viscido a quasi asciutto dopo poca pioggia. Adesso asciugando passa per tutti i gradini, uno alla volta."
+ },
+ {
+  "version_code": 148,
+  "version_name": "2.47",
+  "data": "01/01/2027",
+  "note": "Terreno: di notte non asciuga più, nemmeno col vento. Dopo una pioggerella su terreno asciutto di notte torna al massimo umido, basso grip; il resto lo fa il sole di giorno, un gradino alla volta."
+ },
+ {
+  "version_code": 149,
+  "version_name": "2.48",
+  "data": "01/01/2027",
+  "note": "Terreno: di notte non asciuga più, nemmeno col vento. Dopo una pioggerella su terreno asciutto riparte da umido, buon grip e gli ultimi gradini se li riguadagna col sole; due gocce contano come una rugiada."
+ },
+ {
+  "version_code": 150,
+  "version_name": "2.49",
+  "data": "02/01/2027",
+  "note": "Pioggia o neve: una regola sola per icone, dettaglio e terreno, prima si contraddicevano. Nuova icona pioggia mista a neve."
+ },
+ {
+  "version_code": 151,
+  "version_name": "2.50",
+  "data": "02/01/2027",
+  "note": "Icone della neve rifatte: fiocchi bianchi da 1 a 5 secondo quanta ne cade, come le gocce per la pioggia. Uguale per la pioggia mista a neve."
+ },
+ {
+  "version_code": 152,
+  "version_name": "2.51",
+  "data": "02/01/2027",
+  "note": "Neve: la quantità si legge in centimetri, separata dai mm di pioggia, nelle 24 ore e nei 7 giorni."
+ },
+ {
+  "version_code": 153,
+  "version_name": "2.51",
+  "data": "02/01/2027",
+  "note": "Terreno d'inverno: di notte l'umido risale da sotto, quindi la mattina la superficie torna più umida (fino a grip medio) e di giorno si riasciuga. Corretto sul trail di Montescudo del 2 gennaio."
+ },
+ {
+  "version_code": 154,
+  "version_name": "2.52",
+  "data": "02/01/2027",
+  "note": "Terreno d'inverno: di notte l'umido risale da sotto, quindi la mattina la superficie torna più umida (fino a grip medio) e di giorno si riasciuga. Corretto sul trail di Montescudo del 2 gennaio."
+ },
+ {
+  "version_code": 155,
+  "version_name": "2.53",
+  "data": "02/01/2027",
+  "note": "Vista 24 ore: toccando un'ora il confronto tra le fonti si apre a tutta altezza, si vedono tutte e non finisce più sotto i pulsanti del telefono."
+ }
+]
